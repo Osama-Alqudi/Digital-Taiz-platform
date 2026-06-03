@@ -1,0 +1,38 @@
+name: taiz_digital_gateway
+description: "A new Flutter project for Taiz Digital Gateway."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # إدارة الحالة والبيانات التفاعلية في التطبيق
+  provider: ^6.1.2
+
+  # مكتبة الأيقونات الإضافية المتقدمة (إذا تم استخدامها في الواجهات)
+  font_awesome_flutter: ^10.7.0
+
+  # دعم اللغات والاتجاهات من اليمين إلى اليسار (RTL)
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # تهيئة الخطوط لتجنب تشوه النصوص العربية في ملفات الـ UI
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Regular.ttf
+        - asset: assets/fonts/Tajawal-Bold.ttf
+          weight: 700

@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Boabat Taiz Modern Complete",
+      "request": "launch",
+      "type": "dart"
+    }
+  ]
+}
